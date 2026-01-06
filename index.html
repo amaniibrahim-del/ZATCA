@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZATCA Procurement Case Study: Securiti AI</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        /* Custom font settings if needed, defaulting to sans-serif per Tailwind */
+        body {
+            font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 p-4 md:p-8 text-gray-800">
+
+    <!-- Main Container -->
+    <div class="max-w-6xl mx-auto bg-white shadow-2xl rounded-xl overflow-hidden border border-gray-200">
+        
+        <!-- Header Section -->
+        <div class="bg-[#006C35] text-white p-8 md:p-12 relative overflow-hidden">
+            <div class="absolute top-0 right-0 opacity-10 transform translate-x-10 -translate-y-10">
+                <!-- Shield Icon size 300 -->
+                <i data-lucide="shield" width="300" height="300"></i>
+            </div>
+            <div class="relative z-10">
+                <div class="inline-block px-3 py-1 bg-white/20 rounded-full text-xs font-semibold tracking-wider mb-4 uppercase backdrop-blur-sm">
+                    Procurement Decision Summary
+                </div>
+                <h1 class="text-3xl md:text-5xl font-bold mb-4 leading-tight">
+                    Sovereign, Highest Performing, Lowest Residual Risk
+                </h1>
+                <p class="text-xl md:text-2xl text-green-50 max-w-4xl">
+                    Why ZATCA Selected <span class="font-bold text-white">Securiti AI</span> over the competition.
+                </p>
+            </div>
+        </div>
+
+        <!-- Executive Decision Banner -->
+        <div class="bg-emerald-50 border-b-4 border-[#006C35] p-6 md:p-8 flex flex-col md:flex-row items-start md:items-center gap-6">
+            <div class="bg-white p-4 rounded-full shadow-md shrink-0 text-[#006C35]">
+                <i data-lucide="check-circle-2" width="40" height="40"></i>
+            </div>
+            <div>
+                <h2 class="text-xl font-bold text-[#006C35] mb-2">THE DECISION</h2>
+                <p class="text-gray-700 text-lg leading-relaxed">
+                    Selected <strong>Securiti AI</strong>, deployed on the <strong>Saudi GCP tenant</strong>, as the platform that delivered the highest POC performance, passed vendor risk assurance, and provides the clearest runway to DSPM + AI governance in 2027.
+                </p>
+            </div>
+        </div>
+
+        <!-- The 4 Pillars Grid -->
+        <div class="p-8 md:p-12 bg-white">
+            <h3 class="text-2xl font-bold text-gray-900 mb-8 flex items-center gap-3">
+                <div class="w-2 h-8 bg-[#006C35] rounded-full"></div>
+                The 4 Pillars of the Decision
+            </h3>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Pillar 1 -->
+                <div class="bg-gray-50 p-6 rounded-xl border border-gray-100 hover:border-emerald-200 transition-colors shadow-sm">
+                    <div class="flex items-center gap-3 mb-4 text-[#006C35]">
+                        <i data-lucide="globe" width="24" height="24"></i>
+                        <h4 class="font-bold text-lg">1. Sovereignty with Complete In-Country Telemetry</h4>
+                    </div>
+                    <p class="text-sm text-gray-700 mb-3 leading-relaxed">
+                        <strong>Processing and all platform logs remain in-Kingdom</strong> (audit trails, admin logs, security logs).
+                    </p>
+                    <div class="inline-block bg-emerald-100 text-emerald-800 text-xs px-2 py-1 rounded font-medium border border-emerald-200">
+                        Architecture/Control Requirement
+                    </div>
+                </div>
+
+                <!-- Pillar 2 -->
+                <div class="bg-gray-50 p-6 rounded-xl border border-gray-100 hover:border-emerald-200 transition-colors shadow-sm">
+                    <div class="flex items-center gap-3 mb-4 text-[#006C35]">
+                        <i data-lucide="trophy" width="24" height="24"></i>
+                        <h4 class="font-bold text-lg">2. Best Measured Technical Outcome</h4>
+                    </div>
+                    <p class="text-sm text-gray-700 mb-2 leading-relaxed">
+                        <strong>≥20-point lead</strong> in side-by-side POC on the agreed scorecard (discovery breadth, classification accuracy, performance, workflow fit).
+                    </p>
+                </div>
+
+                <!-- Pillar 3 -->
+                <div class="bg-gray-50 p-6 rounded-xl border border-gray-100 hover:border-emerald-200 transition-colors shadow-sm">
+                    <div class="flex items-center gap-3 mb-4 text-[#006C35]">
+                        <i data-lucide="shield" width="24" height="24"></i>
+                        <h4 class="font-bold text-lg">3. Lowest Residual Third-Party Risk</h4>
+                    </div>
+                    <p class="text-sm text-gray-700 mb-2 leading-relaxed">
+                        Securiti passed vendor risk assessment; alternative had open assurance questions that could not be closed within programme risk tolerance.
+                    </p>
+                </div>
+
+                <!-- Pillar 4 -->
+                <div class="bg-gray-50 p-6 rounded-xl border border-gray-100 hover:border-emerald-200 transition-colors shadow-sm">
+                    <div class="flex items-center gap-3 mb-4 text-[#006C35]">
+                        <i data-lucide="clock" width="24" height="24"></i>
+                        <h4 class="font-bold text-lg">4. Fastest Time-to-Value & Lowest Tool Sprawl</h4>
+                    </div>
+                    <p class="text-sm text-gray-700 mb-2 leading-relaxed">
+                        One unified platform reduces duplicated implementations, integration delays, fragmented dashboards, and rising TCO.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="mt-8 p-4 bg-gray-50 border-l-4 border-gray-400 text-sm text-gray-600 italic">
+                "This is an evidence-led procurement decision. Sovereignty was a prerequisite; the successful vendor was determined by measured performance, risk assurance, and operational sustainability."
+            </div>
+        </div>
+
+        <!-- Evaluation Criteria Section -->
+        <div class="bg-[#1e293b] text-white p-8 md:p-12">
+            <div class="flex flex-col lg:flex-row gap-10">
+                <div class="lg:w-1/3">
+                    <h3 class="text-2xl font-bold mb-4 text-emerald-400">Evaluation Criteria</h3>
+                    <p class="text-gray-300 text-lg font-medium">What "Good" Looked Like</p>
+                    <div class="mt-6 p-5 bg-white/10 rounded-lg text-sm text-gray-300 border border-white/10 leading-relaxed">
+                        <strong class="text-emerald-300 block mb-2">Objective:</strong> 
+                        The objective was not "best discovery tool in marketing terms"; it was "best defensible, sustainable programme platform." These criteria reflect the ZATCA operating model: sovereignty, auditability, continuous evidence, and low residual risk.
+                    </div>
+                </div>
+                <div class="lg:w-2/3 grid gap-5">
+                    <!-- Criteria Item 1 -->
+                    <div class="flex items-start gap-4">
+                        <div class="bg-emerald-500/20 p-1.5 rounded mt-0.5 shrink-0 border border-emerald-500/50">
+                            <i data-lucide="check-circle-2" width="14" height="14" class="text-emerald-400"></i>
+                        </div>
+                        <div>
+                            <span class="font-bold text-white mr-1">Sovereign deployment options:</span>
+                            <span class="text-gray-300">(In-Kingdom) with clear audit boundaries (cloud tenant or on-prem).</span>
+                        </div>
+                    </div>
+                    <!-- Criteria Item 2 -->
+                    <div class="flex items-start gap-4">
+                        <div class="bg-emerald-500/20 p-1.5 rounded mt-0.5 shrink-0 border border-emerald-500/50">
+                            <i data-lucide="check-circle-2" width="14" height="14" class="text-emerald-400"></i>
+                        </div>
+                        <div>
+                            <span class="font-bold text-white mr-1">In-country telemetry and logging:</span>
+                            <span class="text-gray-300">Requirement that platform logs remain in KSA and integrate with internal SOC/SIEM. (Control requirement.)</span>
+                        </div>
+                    </div>
+                    <!-- Criteria Item 3 -->
+                    <div class="flex items-start gap-4">
+                        <div class="bg-emerald-500/20 p-1.5 rounded mt-0.5 shrink-0 border border-emerald-500/50">
+                            <i data-lucide="check-circle-2" width="14" height="14" class="text-emerald-400"></i>
+                        </div>
+                        <div>
+                            <span class="font-bold text-white mr-1">Discovery breadth and depth:</span>
+                            <span class="text-gray-300">Across structured, unstructured, SaaS, cloud, and on-prem — without fragile integration complexity.</span>
+                        </div>
+                    </div>
+                    <!-- Criteria Item 4 -->
+                    <div class="flex items-start gap-4">
+                        <div class="bg-emerald-500/20 p-1.5 rounded mt-0.5 shrink-0 border border-emerald-500/50">
+                            <i data-lucide="check-circle-2" width="14" height="14" class="text-emerald-400"></i>
+                        </div>
+                        <div>
+                            <span class="font-bold text-white mr-1">Classification accuracy:</span>
+                            <span class="text-gray-300">(Low false positives/negatives), contextual detection, and repeatable results.</span>
+                        </div>
+                    </div>
+                    <!-- Criteria Item 5 -->
+                    <div class="flex items-start gap-4">
+                        <div class="bg-emerald-500/20 p-1.5 rounded mt-0.5 shrink-0 border border-emerald-500/50">
+                            <i data-lucide="check-circle-2" width="14" height="14" class="text-emerald-400"></i>
+                        </div>
+                        <div>
+                            <span class="font-bold text-white mr-1">Operationalisation:</span>
+                            <span class="text-gray-300">Ability to convert discovery into privacy operations (DSR fulfilment evidence, assessments, breach workflows, reporting).</span>
+                        </div>
+                    </div>
+                    <!-- Criteria Item 6 -->
+                    <div class="flex items-start gap-4">
+                        <div class="bg-emerald-500/20 p-1.5 rounded mt-0.5 shrink-0 border border-emerald-500/50">
+                            <i data-lucide="check-circle-2" width="14" height="14" class="text-emerald-400"></i>
+                        </div>
+                        <div>
+                            <span class="font-bold text-white mr-1">Security assurance:</span>
+                            <span class="text-gray-300">Vendor risk posture, SDLC/engineering transparency, privileged access model, and support governance.</span>
+                        </div>
+                    </div>
+                    <!-- Criteria Item 7 -->
+                    <div class="flex items-start gap-4">
+                        <div class="bg-emerald-500/20 p-1.5 rounded mt-0.5 shrink-0 border border-emerald-500/50">
+                            <i data-lucide="check-circle-2" width="14" height="14" class="text-emerald-400"></i>
+                        </div>
+                        <div>
+                            <span class="font-bold text-white mr-1">Roadmap alignment:</span>
+                            <span class="text-gray-300">Credible extension to DSPM + AI governance by 2027 without re-platforming.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Side-by-Side POC Results -->
+        <div class="p-8 md:p-12 bg-white">
+            <h3 class="text-2xl font-bold text-gray-900 mb-2">Side-by-Side POC Result</h3>
+            <p class="text-gray-600 mb-8 text-lg">Why Securiti Won (Measured and Repeatable)</p>
+
+            <div class="flex flex-col lg:flex-row gap-10 items-start mb-10">
+                <div class="w-full lg:w-5/12 bg-emerald-50 p-6 rounded-2xl border border-emerald-100">
+                    <div class="relative">
+                        <h4 class="font-bold text-[#006C35] mb-6">Overall Scorecard Result</h4>
+                        <div class="flex mb-2 items-center justify-between">
+                            <div class="text-right w-full">
+                                <span class="text-xs font-bold tracking-wider py-1 px-3 uppercase rounded-full text-emerald-800 bg-emerald-200 border border-emerald-300">
+                                    Winner
+                                </span>
+                            </div>
+                        </div>
+                        
+                        <!-- Securiti Bar -->
+                        <div class="mb-6">
+                            <div class="flex justify-between text-sm font-bold text-gray-700 mb-1">
+                                <span>Securiti AI</span>
+                                <span>High Score</span>
+                            </div>
+                            <div class="flex h-14 overflow-hidden text-xs bg-emerald-200 rounded-lg shadow-inner">
+                                <div style="width: 95%" class="shadow-none flex flex-col text-center whitespace-nowrap text-white justify-center bg-[#006C35] font-bold text-xl">
+                                    Securiti
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- BigID Bar -->
+                        <div class="mb-4">
+                            <div class="flex justify-between text-sm font-bold text-gray-500 mb-1">
+                                <span>BigID</span>
+                                <span>-20 Points</span>
+                            </div>
+                            <div class="flex h-14 overflow-hidden text-xs bg-gray-200 rounded-lg opacity-80 shadow-inner">
+                                <div style="width: 70%" class="shadow-none flex flex-col text-center whitespace-nowrap text-white justify-center bg-gray-500 font-bold text-xl">
+                                    Alternative
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="text-center mt-4 font-bold text-emerald-800 text-lg border-t border-emerald-200 pt-4">
+                            ≥20 Point Lead on Agreed Scorecard
+                        </div>
+                    </div>
+                </div>
+
+                <div class="w-full lg:w-7/12">
+                    <h4 class="font-bold text-gray-900 mb-4 px-2">Where Securiti Led (Scored Categories)</h4>
+                    <div class="grid grid-cols-1 gap-0 bg-white border border-gray-200 rounded-xl overflow-hidden divide-y divide-gray-100">
+                        <!-- Score Item 1 -->
+                        <div class="p-4 hover:bg-gray-50 transition-colors">
+                            <div class="font-bold text-gray-800 mb-1">Discovery Coverage</div>
+                            <div class="text-sm text-gray-600">Across priority repositories and data types (breadth + depth).</div>
+                        </div>
+                        <!-- Score Item 2 -->
+                        <div class="p-4 hover:bg-gray-50 transition-colors">
+                            <div class="font-bold text-gray-800 mb-1">Classification Accuracy</div>
+                            <div class="text-sm text-gray-600">Consistency (strongest signal-to-noise; fewer false positives).</div>
+                        </div>
+                        <!-- Score Item 3 -->
+                        <div class="p-4 hover:bg-gray-50 transition-colors">
+                            <div class="font-bold text-gray-800 mb-1">Performance and Stability</div>
+                            <div class="text-sm text-gray-600">At scale (scan throughput, resilience, operational continuity).</div>
+                        </div>
+                        <!-- Score Item 4 -->
+                        <div class="p-4 hover:bg-gray-50 transition-colors">
+                            <div class="font-bold text-gray-800 mb-1">Workflow Fit</div>
+                            <div class="text-sm text-gray-600">For evidence generation (privacy operations and reporting readiness).</div>
+                        </div>
+                        <!-- Score Item 5 -->
+                        <div class="p-4 hover:bg-gray-50 transition-colors">
+                            <div class="font-bold text-gray-800 mb-1">Operational Manageability</div>
+                            <div class="text-sm text-gray-600">Configuration simplicity, troubleshooting, day-2 operations.</div>
+                        </div>
+                    </div>
+                    <div class="mt-4 bg-amber-50 border-l-4 border-amber-400 p-4 text-sm text-amber-900 rounded-r-lg">
+                        <strong>POC Integrity Controls (Defensibility):</strong> Scorecard criteria and weightings were agreed in advance; tests executed on representative sources; results were repeatable and documented. We are not asking anyone to "trust the vendor"; we are presenting measured results.
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Sovereignty Deep Dive -->
+        <div class="bg-gray-50 p-8 md:p-12 border-t border-gray-200">
+            <div class="flex flex-col md:flex-row gap-10">
+                <div class="md:w-1/2">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4 flex items-center gap-2">
+                        <i data-lucide="server" class="text-[#006C35]"></i>
+                        Sovereignty & Logs
+                    </h3>
+                    
+                    <div class="bg-white p-5 rounded-xl shadow-sm border border-gray-200 mb-6">
+                        <div class="mb-4 pb-4 border-b border-gray-100">
+                            <h5 class="font-bold text-gray-800 mb-1">Acknowledgement</h5>
+                            <p class="text-sm text-gray-600">BigID can deploy on-prem, therefore it can satisfy sovereignty requirements.</p>
+                        </div>
+                        <div>
+                            <h5 class="font-bold text-[#006C35] mb-1">Why Securiti still won</h5>
+                            <p class="text-sm text-gray-600 leading-relaxed">
+                                Securiti met sovereignty requirements on the Saudi GCP tenant while maintaining a <strong>simpler operational model</strong> and proven <strong>faster time-to-value</strong> (no additional on-prem lifecycle burden).
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="space-y-4">
+                        <div class="flex gap-3">
+                            <i data-lucide="lock" class="text-emerald-600 shrink-0 w-5 h-5 mt-1"></i>
+                            <div>
+                                <strong class="block text-gray-900 text-sm">In-country logs as a formal control</strong>
+                                <p class="text-xs text-gray-600">Contractual/technical requirement that all platform logs remain in-Kingdom and are available for internal audit and SOC/SIEM ingestion.</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-3">
+                            <i data-lucide="file-check" class="text-emerald-600 shrink-0 w-5 h-5 mt-1"></i>
+                            <div>
+                                <strong class="block text-gray-900 text-sm">Audit-ready boundary</strong>
+                                <p class="text-xs text-gray-600">Clear segregation of processing, administration, and telemetry inside KSA simplifies compliance evidence and reduces transfer complexity.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="md:w-1/2">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4 flex items-center gap-2">
+                        <i data-lucide="scale" class="text-[#006C35]"></i>
+                        Assurance Confidence
+                    </h3>
+                    <p class="text-sm text-gray-500 mb-4">Government procurement must withstand scrutiny from security, audit, and oversight.</p>
+                    
+                    <div class="space-y-4 bg-white p-6 rounded-xl border border-gray-200">
+                        <div class="flex items-start gap-4">
+                            <i data-lucide="check-circle-2" class="text-emerald-600 shrink-0 mt-1 w-6 h-6"></i>
+                            <div>
+                                <h5 class="font-bold text-gray-800">Securiti (TPRM Passed)</h5>
+                                <p class="text-sm text-gray-600 mt-1">
+                                    Passed due diligence and control assurance requirements.
+                                </p>
+                                <div class="mt-2 text-sm text-gray-600 bg-gray-50 p-2 rounded">
+                                    <strong>Lifecycle support as a differentiator:</strong> Demonstrated strong support responsiveness and escalation governance (clear owner, clear path to engineering, predictable turnaround). Strongest verifiable client references inside and outside of KSA.
+                                </div>
+                                <p class="text-xs text-emerald-700 mt-2 font-medium">Securiti’s acquisition by Veeam reinforces long-term viability.</p>
+                            </div>
+                        </div>
+
+                        <div class="w-full h-px bg-gray-200 my-2"></div>
+
+                        <div class="flex items-start gap-4 opacity-80">
+                            <i data-lucide="alert-triangle" class="text-amber-600 shrink-0 mt-1 w-6 h-6"></i>
+                            <div>
+                                <h5 class="font-bold text-gray-800">Alternative (Open Risks)</h5>
+                                <p class="text-sm text-gray-600 mt-1">
+                                    Had unresolved assurance questions (e.g., <strong>SDLC/engineering footprint transparency</strong> and associated access/handling controls) that could not be closed to the programme’s risk tolerance within the procurement timeline.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Phase 1 Outcomes -->
+        <div class="p-8 md:p-12 bg-white">
+            <h3 class="text-2xl font-bold text-gray-900 mb-2">Phase 1 (Current Scope): SDI + PrivacyOps Outcomes</h3>
+            <p class="text-gray-600 mb-6">Where the platform moves from "tool" to "programme engine."</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+                <div class="p-6 bg-emerald-50 rounded-xl border border-emerald-100">
+                    <i data-lucide="file-search" class="text-[#006C35] mb-3 w-8 h-8"></i>
+                    <h4 class="font-bold text-lg mb-2 text-gray-900">Best Discovery Outcomes</h4>
+                    <p class="text-sm text-gray-700 leading-relaxed">Securiti delivered the most accurate and proven discovery across the widest range of data types and locations tested. <strong>(POC evidence.)</strong></p>
+                </div>
+                <div class="p-6 bg-emerald-50 rounded-xl border border-emerald-100">
+                    <i data-lucide="target" class="text-[#006C35] mb-3 w-8 h-8"></i>
+                    <h4 class="font-bold text-lg mb-2 text-gray-900">Highest Classification Accuracy</h4>
+                    <p class="text-sm text-gray-700 leading-relaxed">Strongest performance in sensitive data classification precision/recall compared to alternatives tested. <strong>(POC evidence.)</strong></p>
+                </div>
+                <div class="p-6 bg-emerald-50 rounded-xl border border-emerald-100">
+                    <i data-lucide="cpu" class="text-[#006C35] mb-3 w-8 h-8"></i>
+                    <h4 class="font-bold text-lg mb-2 text-gray-900">Operationalisation Readiness</h4>
+                    <p class="text-sm text-gray-700 leading-relaxed">SDI outputs translate directly into privacy operations (DSR fulfilment support, assessment evidence, breach scoping inputs) under a single control plane.</p>
+                </div>
+            </div>
+
+            <div class="bg-gray-50 rounded-xl p-6 border border-gray-200">
+                <h4 class="font-bold text-gray-800 mb-4 flex items-center gap-2">
+                    <i data-lucide="bar-chart-3" class="text-[#006C35]"></i>
+                    Outcome-Based Success Measures (Used for Governance)
+                </h4>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                    <div class="flex items-center gap-2 text-sm text-gray-700 font-medium">
+                        <div class="w-1.5 h-1.5 bg-emerald-500 rounded-full shrink-0"></div>
+                        Coverage of priority repositories
+                    </div>
+                    <div class="flex items-center gap-2 text-sm text-gray-700 font-medium">
+                        <div class="w-1.5 h-1.5 bg-emerald-500 rounded-full shrink-0"></div>
+                        Classification accuracy & false-positive reduction
+                    </div>
+                    <div class="flex items-center gap-2 text-sm text-gray-700 font-medium">
+                        <div class="w-1.5 h-1.5 bg-emerald-500 rounded-full shrink-0"></div>
+                        Reduction in DSR cycle time & manual effort
+                    </div>
+                    <div class="flex items-center gap-2 text-sm text-gray-700 font-medium">
+                        <div class="w-1.5 h-1.5 bg-emerald-500 rounded-full shrink-0"></div>
+                        Completeness & consistency of evidence for audit
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Roadmap -->
+        <div class="bg-gradient-to-br from-gray-900 to-gray-800 text-white p-8 md:p-12">
+            <h3 class="text-2xl font-bold mb-8 flex items-center gap-2">
+                <i data-lucide="trending-up" class="text-emerald-400"></i>
+                2026–2027 Roadmap: DSPM + AI Governance
+            </h3>
+            <div class="flex flex-col md:flex-row gap-12">
+                <div class="md:w-1/2 border-l-2 border-emerald-500 ml-2 pl-8 space-y-12">
+                    <!-- 2026 -->
+                    <div class="relative">
+                        <span class="absolute -left-[41px] top-0 flex items-center justify-center w-6 h-6 bg-emerald-500 rounded-full ring-4 ring-gray-900">
+                            <span class="w-2 h-2 bg-white rounded-full"></span>
+                        </span>
+                        <h4 class="text-xl font-bold text-emerald-400 mb-2">2026</h4>
+                        <p class="text-gray-300">Extend SDI coverage and stabilise operational reporting and evidence packs.</p>
+                    </div>
+
+                    <!-- 2027 -->
+                    <div class="relative">
+                        <span class="absolute -left-[41px] top-0 flex items-center justify-center w-6 h-6 bg-white rounded-full ring-4 ring-gray-900">
+                            <span class="w-2 h-2 bg-emerald-500 rounded-full"></span>
+                        </span>
+                        <h4 class="text-xl font-bold text-white mb-2">Q3 2027</h4>
+                        <p class="text-gray-300">Introduce DSPM posture controls and AI governance (inventory/registry, policy controls, risk reporting) as a natural expansion of the existing platform foundation.</p>
+                    </div>
+                </div>
+
+                <div class="md:w-1/2">
+                    <div class="bg-white/5 rounded-xl border border-white/10 p-6">
+                        <h5 class="font-bold text-lg mb-4 text-emerald-300 border-b border-white/10 pb-2">Why a unified platform matters:</h5>
+                        <p class="text-sm text-gray-400 mb-4 italic">Alternatives often require multiple tools to approximate the combined scope (discovery + privacy ops + DSPM + AI governance), driving:</p>
+                        <ul class="text-sm text-gray-300 space-y-3">
+                            <li class="flex gap-2">
+                                <span class="text-red-400 font-bold">•</span>
+                                Higher TCO and duplicated implementations.
+                            </li>
+                            <li class="flex gap-2">
+                                <span class="text-red-400 font-bold">•</span>
+                                Integration complexity and delays.
+                            </li>
+                            <li class="flex gap-2">
+                                <span class="text-red-400 font-bold">•</span>
+                                Fragmented dashboards and inconsistent evidence trails.
+                            </li>
+                            <li class="flex gap-2">
+                                <span class="text-red-400 font-bold">•</span>
+                                Slower benefits realisation and reduced ROI.
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="bg-[#006C35] text-white p-6 text-center text-sm">
+            <p class="opacity-80">Internal Procurement Case Study • Evidence-Led Decision Making • ZATCA</p>
+        </div>
+
+    </div>
+
+    <!-- Initialize Lucide Icons -->
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
